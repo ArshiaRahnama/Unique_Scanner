@@ -30,21 +30,15 @@ payloads and more. Every finding comes with a plain-language explanation and a s
 
 <div align="center">
 
-<img src="docs/screenshots/results-en.png" width="860" alt="Unique Scanner — results screen (English)">
+<img src="docs/screenshots/results-en.png" width="860" alt="Unique Scanner — results screen">
 
 <sub>Results screen — every finding comes with a plain explanation and a fix. (Sample data)</sub>
 
 <br><br>
 
-<img src="docs/screenshots/results-fa.png" width="860" alt="Unique Scanner — نتایج اسکن (فارسی)">
-
-<sub>همون صفحه به فارسی و راست‌به‌چپ</sub>
-
-<br><br>
-
 | Home | Scanning |
 |:---:|:---:|
-| <img src="docs/screenshots/home-en.png" width="420" alt="Home screen"> | <img src="docs/screenshots/scanning-fa.png" width="420" alt="Scan in progress"> |
+| <img src="docs/screenshots/home-en.png" width="420" alt="Home screen"> | <img src="docs/screenshots/scanning-en.png" width="420" alt="Scan in progress"> |
 
 </div>
 

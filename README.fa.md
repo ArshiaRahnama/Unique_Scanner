@@ -30,15 +30,9 @@ Unique Scanner پوشه‌ی `resources` سرورت رو می‌گرده و ال
 
 <div align="center">
 
-<img src="docs/screenshots/results-fa.png" width="860" alt="Unique Scanner — نتایج اسکن (فارسی)">
+<img src="docs/screenshots/results-fa.png" width="860" alt="Unique Scanner — نتایج اسکن">
 
 <sub>صفحه‌ی نتایج؛ برای هر مورد یه توضیح ساده و راه‌حل داره. (داده‌ی نمونه)</sub>
-
-<br><br>
-
-<img src="docs/screenshots/results-en.png" width="860" alt="Unique Scanner — results screen (English)">
-
-<sub>The same screen in English (LTR)</sub>
 
 <br><br>
 
