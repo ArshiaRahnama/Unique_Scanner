@@ -26,6 +26,28 @@ Unique Scanner پوشه‌ی `resources` سرورت رو می‌گرده و ال
 
 > این برنامه یه اسکنر **ایستاست**. هیچ فایلی رو اجرا، ویرایش، جابه‌جا یا حذف نمی‌کنه.
 
+## 📸 اسکرین‌شات‌ها
+
+<div align="center">
+
+<img src="docs/screenshots/results-fa.png" width="860" alt="Unique Scanner — نتایج اسکن (فارسی)">
+
+<sub>صفحه‌ی نتایج؛ برای هر مورد یه توضیح ساده و راه‌حل داره. (داده‌ی نمونه)</sub>
+
+<br><br>
+
+<img src="docs/screenshots/results-en.png" width="860" alt="Unique Scanner — results screen (English)">
+
+<sub>The same screen in English (LTR)</sub>
+
+<br><br>
+
+| صفحه‌ی اصلی | در حال اسکن |
+|:---:|:---:|
+| <img src="docs/screenshots/home-fa.png" width="420" alt="صفحه‌ی اصلی"> | <img src="docs/screenshots/scanning-fa.png" width="420" alt="در حال اسکن"> |
+
+</div>
+
 ## ✨ امکانات
 
 | | |
